@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css custom property, use var & calc</title>
+
+    <style>
+        :root {
+            --primary-color: rgb(255, 0, 89);
+            --secondary-color: rgb(0, 255, 238);
+            --font-size: 30px;
+        }
+
+
+        h1 {
+            color: var(--primary-color);
+            font-size: var(--font-size);
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: var(--font-size);
+        }
+        .box{
+            border: 2px solid var(--primary-color) ;
+            width: calc(100% - 300px);
+            margin: 0 auto;
+        }
+       .box h5 {
+            color: var(--primary-color);
+            font-size: var(--font-size);
+        }
+
+        .box p {
+            color: var(--secondary-color);
+            font-size: var(--font-size);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> This is Css Custom property</h1>
+
+    <h3> This is practice time</h3>
+
+    <div class="box">
+        <h5> My boss change his mind</h5>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci id pariatur laudantium, eveniet quis
+            delectus quia veritatis earum sed sequi.</p>
+    </div>
+
+
+</body>
+
+</html>
